@@ -11,7 +11,7 @@
     "@thi.ng/pixel": "7.5.15",
     "@thi.ng/pixel-dither": "1.1.183",
     "clean-css": "5.3.3",
-    "eleventy-plugin-inline-link-favicon": "1.1.0",
+    "eleventy-plugin-inline-link-favicon": "1.1.1",
     "markdown-it": "14.1.0",
     "netlify-plugin-minify-html": "0.3.1",
     "sharp": "0.34.5"

@@ -30,8 +30,8 @@ importers:
         specifier: 5.3.3
         version: 5.3.3
       eleventy-plugin-inline-link-favicon:
-        specifier: 1.1.0
-        version: 1.1.0
+        specifier: 1.1.1
+        version: 1.1.1
       markdown-it:
         specifier: 14.1.0
         version: 14.1.0
@@ -557,8 +557,8 @@ packages:
   ee-first@1.1.1:
     resolution: {integrity: sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==}
 
-  eleventy-plugin-inline-link-favicon@1.1.0:
-    resolution: {integrity: sha512-ZhzQ9WYwhrHBGHv1fBwK1y2QYYJt8jX4oUL3jB82AWCv03WpiMBK77OIJcGBo7XQdo4gIm6oPQZ8tG/150ApeA==}
+  eleventy-plugin-inline-link-favicon@1.1.1:
+    resolution: {integrity: sha512-D9yNthCFWHfUy3GmLZAjfTxqfNHgrAyY3f6dyh5RtVHHQVMlcWXcPq3R8xfBiXgbE5bys+XkGYe7Sfr062rwWg==}
 
   encodeurl@2.0.0:
     resolution: {integrity: sha512-Q0n9HRi4m6JuGIV1eFlmvJB7ZEVxu93IrMyiMsGC0lrMJMWzRgx6WGquyfQgZVb31vhGgXnfmPNNXmxnOkRBrg==}
@@ -1568,7 +1568,7 @@ snapshots:
 
   ee-first@1.1.1: {}
 
-  eleventy-plugin-inline-link-favicon@1.1.0: {}
+  eleventy-plugin-inline-link-favicon@1.1.1: {}
 
   encodeurl@2.0.0: {}
 
